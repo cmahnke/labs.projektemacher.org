@@ -119,6 +119,10 @@ params:
 
 * StoryMapJS [![CI](https://github.com/cmahnke/StoryMapJS/actions/workflows/ci.yml/badge.svg)](https://github.com/cmahnke/StoryMapJS/actions/workflows/ci.yml) [![Release](https://github.com/cmahnke/StoryMapJS/actions/workflows/package.yml/badge.svg)](https://github.com/cmahnke/StoryMapJS/actions/workflows/package.yml)
 
+* `resync-client` [![CI](https://github.com/cmahnke/resync-client/actions/workflows/ci.yml/badge.svg)](https://github.com/cmahnke/resync-client/actions/workflows/ci.yml) [![Publish](https://github.com/cmahnke/resync-client/actions/workflows/publish.yml/badge.svg)](https://github.com/cmahnke/resync-client/actions/workflows/publish.yml)
+
+* `@projektemacher/code-citation-lint` [![CI](https://github.com/cmahnke/code-citation-lint/actions/workflows/ci.yml/badge.svg)](https://github.com/cmahnke/code-citation-lint/actions/workflows/ci.yml) [![Publish](https://github.com/cmahnke/code-citation-lint/actions/workflows/publish.yml/badge.svg)](https://github.com/cmahnke/code-citation-lint/actions/workflows/publish.yml)
+
 ## Other
 {.status}
 
